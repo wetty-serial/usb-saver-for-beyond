@@ -4,7 +4,7 @@
 
 Plugging a USB device such as a VIVE Facial Tracker into the Bigscreen Beyond 2e's USB port can cause the headset's board to heat up during use, leading to tracking dropouts and frame drops that worsen over time. USB Saver for Beyond is a Windows app aimed at addressing this instability. It reduces load by turning off unused cameras (the USB face camera and built-in eye cameras) based on your VRChat state, while automatically adjusting the fan speed to cool the board. This is an unofficial tool and is not affiliated with Bigscreen, Inc.
 
-![Alone: cameras off and fan at maximum. Someone joins: cameras on. Mic muted: fan at maximum. Board is hot: face camera off.](docs/how_en.png)
+![Alone in a world: cameras off, fan 100%. Someone joins: cameras on. Mic muted: fan 100%. Board at 75 °C or higher: face camera off.](docs/how_en.png)
 
 ![USB Saver for Beyond](docs/screen_en.png)
 
