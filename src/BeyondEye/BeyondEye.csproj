@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <!-- Part of Windows, so this file stays a few kilobytes and starts at once. -->
+    <TargetFramework>net48</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyTitle>USB Saver for Beyond アイカメラ</AssemblyTitle>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/UsbSaverForBeyond/UsbSaverForBeyond.csproj" />
+    <Project Path="src/UsbHelper/UsbHelper.csproj" />
+    <Project Path="src/BeyondEye/BeyondEye.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/UsbSaverForBeyond.Tests.csproj" />
+  </Folder>
+</Solution>
