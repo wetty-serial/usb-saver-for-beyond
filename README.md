@@ -2,7 +2,7 @@
 
 [English](README.en.md)
 
-Bigscreen Beyond 2e のカメラは、誰も見ていない間や負荷が高いときも USB 帯域と処理時間を使い続けます。VRChat の状態に合わせて不要なときにカメラを止め、ファン速度も自動で切り替える Windows アプリです（Bigscreen, Inc. とは無関係の非公式ツールです）。
+Bigscreen Beyond 2e 本体の USB ポートに VIVE Facial Tracker などの USB デバイスを接続して使っていると、使用中に本体の基板が発熱し、トラッキングの欠けやフレーム落ちといった不安定な動作が悪化することがあります。USB Saver for Beyond は、こうした不安定な動作を解決することを目的とした Windows アプリです。VRChat の状態に合わせて使っていないカメラ（USB のフェイスカメラと内蔵のアイカメラ）を止めて負荷を減らし、ファン速度も自動で調整して基板を冷やします。Bigscreen, Inc. とは無関係の非公式ツールです。
 
 ![USB Saver for Beyond の画面](docs/screen.png)
 
