@@ -3,6 +3,7 @@ using System.IO;
 using System.Text;
 using System.Text.Encodings.Web;
 using System.Text.Json;
+using UsbSaverForBeyond.Devices;
 using Valve.VR;
 
 namespace UsbSaverForBeyond;
@@ -63,6 +64,7 @@ internal static class SteamVrAddon
     /// <summary>The --steamvr on|off command: start the app with SteamVR, or stop doing so.</summary>
     public static int Run(bool on)
     {
+        if (!Processes.Running().ContainsKey("vrserver.exe")) return 1; // connecting would start SteamVR; the app repeats this when it runs
         try
         {
             var error = EVRInitError.None;

@@ -1,6 +1,6 @@
 <Project>
   <PropertyGroup>
-    <Version>1.1.1</Version>
+    <Version>1.1.2</Version>
     <Product>USB Saver for Beyond</Product>
     <Company>wetty_serial</Company>
     <LangVersion>latest</LangVersion>
